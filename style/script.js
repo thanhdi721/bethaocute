@@ -11,9 +11,9 @@ nyanCat.addEventListener('touchstart', () => {
 });
 
 const messages = [
-  "Anh yêu em 💕", "Anh thương em 🤗", "I Love You 🥰", "Em thật xinh đẹp",
+  "Bé Thảo cute 💕", "Bé Thảo xinh đẹp 🤗", "Bé Thảo Zy cute 🥰", "Em thật xinh đẹp",
   "Hạnh phúc nhé 💫", "❤️ Gửi yêu thương ❤️", "Luôn mỉm cười nhé 😊",
-  "Love You 3000 💖", "Cảm ơn vì tất cả 🌸",
+  "Bé Thảo xênh gái 💖", "Cảm ơn vì tất cả 🌸",
   "Em là một món quà 🎁", "Trái tim này là của em 💘",
   "Em làm thế giới này đẹp hơn 💐", "Love You In Every Universe",
   "Em là duy nhất 💞", "Saranghaeyo❤️",
